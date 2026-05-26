@@ -1,0 +1,35 @@
+{
+  "name": "hermes-ani-agents",
+  "version": "0.1.0",
+  "description": "Animated local dashboard for Hermes Agent and OpenClaw sessions",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "hermes-agent",
+    "openclaw",
+    "dashboard",
+    "agents",
+    "animations"
+  ],
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:web": "vite --port 5732",
+    "dev:api": "node server/index.mjs",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5732",
+    "start": "NODE_ENV=production node server/index.mjs",
+    "check": "npm run build"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "6.0.2",
+    "cors": "2.8.6",
+    "express": "5.2.1",
+    "lucide-react": "1.16.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "vite": "8.0.14"
+  },
+  "devDependencies": {
+    "concurrently": "9.2.1"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sunny-chopper",
+  "label": "Chopper / Olymp Main",
+  "purpose": "Bundled demo animation assets so fresh installs show a working animated agent without private media setup.",
+  "states": {
+    "idle": {
+      "asset": "idle-ui.webm",
+      "poster": "idle-poster.png"
+    },
+    "thinking": {
+      "asset": "thinking-ui.webm",
+      "poster": "thinking-poster.png"
+    },
+    "working": {
+      "asset": "working-ui.webm",
+      "poster": "working-poster.png"
+    },
+    "error": {
+      "asset": "error-ui.webm",
+      "poster": "error-poster.png"
+    }
+  },
+  "format": "vp9-alpha-webm with png poster fallback",
+  "licenseFile": "ASSET_LICENSE.md"
+}
